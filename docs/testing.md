@@ -11,4 +11,7 @@ Pengujian sistem keamanan/validasi telah berfungsi (dengan memasukkan pass yg sa
 API daftar kegiatan public berhasil
 
 ![alt text](test-public-members.png)
-API daftar anggota
+API daftar anggota public
+
+![alt text](test-public-contact.png)
+API contact public berhasil

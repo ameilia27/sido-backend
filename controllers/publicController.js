@@ -54,7 +54,22 @@ const getMembers = (req, res) => {
     });
 };
 
+//  API Kontak
+const getContact = (req, res) => {
+    res.status(200).json({
+        status: "success",
+        data: {
+            email: "halo@satuasa.org",
+            telepon: "+6281234567890",
+            instagram: "@satuasa_org",
+            alamat: "Sekretariat SATUASA, Gedung Kemahasiswaan Lt. 2"
+        }
+    });
+};
+
+
 module.exports = {
     getActivities,
-    getMembers
+    getMembers,
+    getContact
 };

@@ -9,4 +9,7 @@ router.get('/activities', publicController.getActivities);
 // endpoint GET daftar anggota
 router.get('/members', publicController.getMembers);
 
+// endpoint GET kontak
+router.get('/contact', publicController.getContact);
+
 module.exports = router;
