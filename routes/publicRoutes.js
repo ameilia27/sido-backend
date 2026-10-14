@@ -12,4 +12,8 @@ router.get('/members', publicController.getMembers);
 // endpoint GET kontak
 router.get('/contact', publicController.getContact);
 
+//endpont GET detail publik
+router.get('/activities/:id', publicController.getActivityById);
+router.get('/members/:id', publicController.getMemberById);
+
 module.exports = router;

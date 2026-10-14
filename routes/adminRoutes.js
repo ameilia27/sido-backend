@@ -19,4 +19,9 @@ router.delete('/members/:id', adminController.deleteMember);
 // --- ROUTE UPDATE ORGANISASI ---
 router.put('/organization', adminController.updateOrganization);
 
+// --- ROUTE LAINNYA ---
+router.post('/logout', adminController.logoutAdmin);
+router.get('/members', adminController.getAdminMembers);
+router.put('/contact', adminController.updateContact);
+
 module.exports = router;

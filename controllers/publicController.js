@@ -67,9 +67,28 @@ const getContact = (req, res) => {
     });
 };
 
+// --- DETAIL PUBLIK ---
+
+const getActivityById = (req, res) => {
+    const { id } = req.params;
+    res.status(200).json({
+        status: "success",
+        message: `Menampilkan detail kegiatan ID ${id} (Mock)`
+    });
+};
+
+const getMemberById = (req, res) => {
+    const { id } = req.params;
+    res.status(200).json({
+        status: "success",
+        message: `Menampilkan detail anggota ID ${id} (Mock)`
+    });
+};
 
 module.exports = {
     getActivities,
     getMembers,
-    getContact
+    getContact,
+    getActivityById,
+    getMemberById
 };

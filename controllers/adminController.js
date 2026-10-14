@@ -80,6 +80,27 @@ const updateOrganization = (req, res) => {
     });
 };
 
+const logoutAdmin = (req, res) => {
+    res.status(200).json({
+        status: "success",
+        message: "Logout berhasil (Mock)"
+    });
+};
+
+const getAdminMembers = (req, res) => {
+    res.status(200).json({
+        status: "success",
+        message: "Menampilkan semua anggota untuk dashboard admin (Mock)"
+    });
+};
+
+const updateContact = (req, res) => {
+    res.status(200).json({
+        status: "success",
+        message: "Data kontak berhasil diperbarui (Mock)"
+    });
+};
+
 module.exports = {
     loginAdmin,
     createActivity,
@@ -88,5 +109,8 @@ module.exports = {
     createMember,
     updateMember,
     deleteMember,
-    updateOrganization
+    updateOrganization,
+    logoutAdmin,
+    getAdminMembers,
+    updateContact
 };

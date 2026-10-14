@@ -24,3 +24,6 @@ API CRUD Anggota untuk admin
 
 ![alt text](test-admin-update-org.png)
 API update organisasi untuk admin berhasil
+
+![alt text](test-admin-logout.png)
+API Logout admin berhasil
