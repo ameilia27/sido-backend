@@ -47,10 +47,38 @@ const deleteActivity = (req, res) => {
         message: `Kegiatan dengan ID ${id} berhasil dihapus (Mock)`
     });
 };
+// --- CRUD ANGGOTA ---
+
+const createMember = (req, res) => {
+    res.status(201).json({
+        status: "success",
+        message: "Data anggota berhasil ditambahkan (Mock)"
+    });
+};
+
+const updateMember = (req, res) => {
+    const { id } = req.params;
+    res.status(200).json({
+        status: "success",
+        message: `Data anggota dengan ID ${id} berhasil diperbarui (Mock)`
+    });
+};
+
+const deleteMember = (req, res) => {
+    const { id } = req.params;
+    res.status(200).json({
+        status: "success",
+        message: `Data anggota dengan ID ${id} berhasil dihapus (Mock)`
+    });
+};
+
 
 module.exports = {
     loginAdmin,
     createActivity,
     updateActivity,
-    deleteActivity
+    deleteActivity,
+    createMember,
+    updateMember,
+    deleteMember
 };

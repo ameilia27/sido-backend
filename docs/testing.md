@@ -18,3 +18,6 @@ API contact public berhasil
 
 ![alt text](test-admin-create-activity.png)
 API CRUD Kegiatan untuk admin
+
+![alt text](test-admin-delete-members.png)
+API CRUD Anggota untuk admin

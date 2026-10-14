@@ -11,4 +11,9 @@ router.post('/activities', adminController.createActivity);
 router.put('/activities/:id', adminController.updateActivity);
 router.delete('/activities/:id', adminController.deleteActivity);
 
+// --- ROUTE CRUD ANGGOTA ---
+router.post('/members', adminController.createMember);
+router.put('/members/:id', adminController.updateMember);
+router.delete('/members/:id', adminController.deleteMember);
+
 module.exports = router;
