@@ -16,4 +16,7 @@ router.post('/members', adminController.createMember);
 router.put('/members/:id', adminController.updateMember);
 router.delete('/members/:id', adminController.deleteMember);
 
+// --- ROUTE UPDATE ORGANISASI ---
+router.put('/organization', adminController.updateOrganization);
+
 module.exports = router;

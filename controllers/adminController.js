@@ -72,6 +72,13 @@ const deleteMember = (req, res) => {
     });
 };
 
+// --- UPDATE ORGANISASI ---
+const updateOrganization = (req, res) => {
+    res.status(200).json({
+        status: "success",
+        message: "Data profil organisasi berhasil diperbarui (Mock)"
+    });
+};
 
 module.exports = {
     loginAdmin,
@@ -80,5 +87,6 @@ module.exports = {
     deleteActivity,
     createMember,
     updateMember,
-    deleteMember
+    deleteMember,
+    updateOrganization
 };

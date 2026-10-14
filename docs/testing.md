@@ -21,3 +21,6 @@ API CRUD Kegiatan untuk admin
 
 ![alt text](test-admin-delete-members.png)
 API CRUD Anggota untuk admin
+
+![alt text](test-admin-update-org.png)
+API update organisasi untuk admin berhasil
