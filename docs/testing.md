@@ -9,3 +9,6 @@ Pengujian sistem keamanan/validasi telah berfungsi (dengan memasukkan pass yg sa
 
 ![alt text](test-public-activities.png)
 API daftar kegiatan public berhasil
+
+![alt text](test-public-members.png)
+API daftar anggota

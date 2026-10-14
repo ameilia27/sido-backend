@@ -23,12 +23,38 @@ const getActivities = (req, res) => {
         }
     ];
 
+
     res.status(200).json({
         status: "success",
         data: activitiesData
     });
 };
 
+const getMembers = (req, res) => {
+    const membersData = [
+        {
+            id: 1,
+            nama: "Budi Santoso",
+            divisi: "Kaderisasi",
+            jabatan: "Ketua Divisi",
+            status_publikasi: true
+        },
+        {
+            id: 2,
+            nama: "Siti Aminah",
+            divisi: "Humas",
+            jabatan: "Anggota",
+            status_publikasi: true
+        }
+    ];
+
+    res.status(200).json({
+        status: "success",
+        data: membersData
+    });
+};
+
 module.exports = {
-    getActivities
+    getActivities,
+    getMembers
 };
