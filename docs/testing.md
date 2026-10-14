@@ -7,3 +7,5 @@ Autentikasi admin, Pengujian API login berhasil (username dan pass benar)
 ![alt text](test-login-admin-error.png)
 Pengujian sistem keamanan/validasi telah berfungsi (dengan memasukkan pass yg salah)
 
+![alt text](test-public-activities.png)
+API daftar kegiatan public berhasil
