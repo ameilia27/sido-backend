@@ -15,3 +15,6 @@ API daftar anggota public
 
 ![alt text](test-public-contact.png)
 API contact public berhasil
+
+![alt text](test-admin-create-activity.png)
+API CRUD Kegiatan untuk admin

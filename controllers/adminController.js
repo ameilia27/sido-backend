@@ -19,6 +19,38 @@ const loginAdmin = (req, res) => {
     }
 };
 
+// --- CRUD KEGIATAN ---
+
+// Menambah kegiatan baru (POST)
+const createActivity = (req, res) => {
+    // Nanti di sini ada logika insert ke database PostgreSQL
+    res.status(201).json({
+        status: "success",
+        message: "Kegiatan berhasil ditambahkan (Mock)"
+    });
+};
+
+// Mengedit kegiatan berdasarkan ID (PUT)
+const updateActivity = (req, res) => {
+    const { id } = req.params; // Mengambil ID dari URL
+    res.status(200).json({
+        status: "success",
+        message: `Kegiatan dengan ID ${id} berhasil diperbarui (Mock)`
+    });
+};
+
+// Menghapus kegiatan berdasarkan ID (DELETE)
+const deleteActivity = (req, res) => {
+    const { id } = req.params; // Mengambil ID dari URL
+    res.status(200).json({
+        status: "success",
+        message: `Kegiatan dengan ID ${id} berhasil dihapus (Mock)`
+    });
+};
+
 module.exports = {
-    loginAdmin
+    loginAdmin,
+    createActivity,
+    updateActivity,
+    deleteActivity
 };
