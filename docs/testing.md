@@ -27,3 +27,6 @@ API update organisasi untuk admin berhasil
 
 ![alt text](test-admin-logout.png)
 API Logout admin berhasil
+
+![alt text](test-health.png)
+ health endpoint berhasil

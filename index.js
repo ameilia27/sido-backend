@@ -5,6 +5,14 @@ const port = 3000;
 
 app.use(express.json());
 
+// Endpoint health check
+app.get('/health', (req, res) => {
+    res.status(200).json({ 
+        status: "success",
+        message: "Server berjalan dengan baik (OK)"
+    });
+});
+
 // Import Routes
 const adminRoutes = require('./routes/adminRoutes');
 const publicRoutes = require('./routes/publicRoutes');
