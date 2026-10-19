@@ -30,3 +30,9 @@ API Logout admin berhasil
 
 ![alt text](test-health.png)
  health endpoint berhasil
+
+ ![alt text](test-error-404.png)
+ test error berhasil(validation dan error handling dasar)
+
+ ![alt text](test-validation.png)
+ test validation berhasil (validation dan error handling dasar)

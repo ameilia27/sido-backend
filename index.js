@@ -21,6 +21,14 @@ const publicRoutes = require('./routes/publicRoutes');
 app.use('/api/admin', adminRoutes);
 app.use('/api/public', publicRoutes);
 
+// --- ERROR HANDLING 404 ---
+app.use((req, res, next) => {
+    res.status(404).json({
+        status: "error",
+        message: "Endpoint tidak ditemukan. Cek kembali URL Anda!"
+    });
+});
+
 // Jalankan Server
 app.listen(port, () => {
     console.log(`Server berjalan di http://localhost:${port}`);

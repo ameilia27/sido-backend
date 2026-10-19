@@ -21,12 +21,22 @@ const loginAdmin = (req, res) => {
 
 // --- CRUD KEGIATAN ---
 
-// Menambah kegiatan baru (POST)
+// Menambahi kegiatan baru (POST) dengan validasi
 const createActivity = (req, res) => {
-    // Nanti di sini ada logika insert ke database PostgreSQL
+    const { nama, tanggal } = req.body;
+
+    // Cek apakah nama atau tanggal kosong
+    if (!nama || !tanggal) {
+        return res.status(400).json({
+            status: "fail",
+            message: "Validasi gagal: Nama kegiatan dan tanggal wajib diisi!"
+        });
+    }
+
+    // Jika lengkap, lanjut (Mock)
     res.status(201).json({
         status: "success",
-        message: "Kegiatan berhasil ditambahkan (Mock)"
+        message: `Kegiatan '${nama}' berhasil ditambahkan (Mock)`
     });
 };
 
