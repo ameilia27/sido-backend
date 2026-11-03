@@ -39,3 +39,6 @@ API Logout admin berhasil
 
  ![alt text](konek-db-postgre.png)
  berhasil koneksi ke database
+
+ ![alt text](test-api-anggota.png)
+ berhasil test api anggota

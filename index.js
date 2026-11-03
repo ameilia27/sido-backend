@@ -17,10 +17,12 @@ app.get('/health', (req, res) => {
 // Import Routes
 const adminRoutes = require('./routes/adminRoutes');
 const publicRoutes = require('./routes/publicRoutes');
+const anggotaRoutes = require('./routes/anggotaRoutes');
 
 // Daftarkan Routes
 app.use('/api/admin', adminRoutes);
 app.use('/api/public', publicRoutes);
+app.use('/api/anggota', anggotaRoutes);
 
 // --- ERROR HANDLING 404 ---
 app.use((req, res, next) => {
