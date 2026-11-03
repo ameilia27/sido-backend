@@ -1,5 +1,6 @@
 // index.js
 const express = require('express');
+require('./config/db'); // Import konfigurasi database
 const app = express();
 const port = 3000;
 

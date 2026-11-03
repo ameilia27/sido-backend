@@ -36,3 +36,6 @@ API Logout admin berhasil
 
  ![alt text](test-validation.png)
  test validation berhasil (validation dan error handling dasar)
+
+ ![alt text](konek-db-postgre.png)
+ berhasil koneksi ke database
