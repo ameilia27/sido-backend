@@ -43,3 +43,8 @@ exports.login = async (req, res) => {
         res.status(500).json({ error: "Server Error" });
     }
 };
+
+//logout
+exports.logout = (req, res) => {
+    res.json({ message: "Logout berhasil!." });
+};

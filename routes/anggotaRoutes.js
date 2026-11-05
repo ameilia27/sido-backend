@@ -1,9 +1,10 @@
 const express = require('express');
 const router = express.Router();
 const pool = require('../config/db'); // Panggil koneksi database yang tadi
+const verifyToken = require('../middleware/authMiddleware');
 
 // GET: Mengambil semua data anggota dari database PostgreSQL
-router.get('/', async (req, res) => {
+router.get('/', verifyToken, async (req, res) => {
     try {
         const result = await pool.query('SELECT * FROM anggota');
         res.status(200).json({
