@@ -17,14 +17,16 @@ app.get('/health', (req, res) => {
 // Import Routes
 const adminRoutes = require('./routes/adminRoutes');
 const publicRoutes = require('./routes/publicRoutes');
-const anggotaRoutes = require('./routes/anggotaRoutes');
 const authRoutes = require('./routes/authRoutes');
+const kegiatanRoutes = require('./routes/kegiatanRoutes');
+const anggotaRoutes = require('./routes/anggotaRoutes');
 
 // Daftarkan Routes
 app.use('/api/admin', adminRoutes);
 app.use('/api/public', publicRoutes);
-app.use('/api/anggota', anggotaRoutes);
 app.use('/api/auth', authRoutes);
+app.use('/api/kegiatan', kegiatanRoutes);
+app.use('/api/anggota', anggotaRoutes);
 
 // --- ERROR HANDLING 404 ---
 app.use((req, res, next) => {
