@@ -8,4 +8,7 @@ router.get('/', verifyToken, anggotaController.getAllAnggota);
 router.put('/:id', verifyToken, anggotaController.updateAnggota);
 router.delete('/:id', verifyToken, anggotaController.deleteAnggota);
 
+router.get('/search/nama', anggotaController.searchAnggota);
+router.get('/:id', anggotaController.getAnggotaById);
+
 module.exports = router;

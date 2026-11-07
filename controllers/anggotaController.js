@@ -59,3 +59,37 @@ exports.deleteAnggota = async (req, res) => {
         res.status(500).json({ error: "Gagal menghapus anggota" });
     }
 };
+
+// PENCARIAN (PUBLIK): Mencari anggota berdasarkan nama
+exports.searchAnggota = async (req, res) => {
+    // Kita akan mengambil kata kunci dari URL query, misal: ?keyword=budi
+    const { keyword } = req.query; 
+    try {
+        // ILIKE untuk pencarian fleksibel (huruf besar/kecil bebas)
+        // is_public = true memastikan hanya anggota publik yang tampil
+        const result = await pool.query(
+            "SELECT * FROM anggota WHERE nama_lengkap ILIKE $1 AND is_public = true ORDER BY nama_lengkap ASC",
+            [`%${keyword}%`]
+        );
+        res.status(200).json(result.rows);
+    } catch (err) {
+        console.error(err.message);
+        res.status(500).json({ error: "Gagal mencari anggota" });
+    }
+};
+
+// DETAIL PROFIL (PUBLIK): Menampilkan satu profil anggota berdasarkan ID
+exports.getAnggotaById = async (req, res) => {
+    const { id } = req.params;
+    try {
+        const result = await pool.query(
+            "SELECT * FROM anggota WHERE id = $1 AND is_public = true",
+            [id]
+        );
+        if (result.rows.length === 0) return res.status(404).json({ message: "Profil anggota tidak ditemukan atau diprivat" });
+        res.status(200).json(result.rows[0]);
+    } catch (err) {
+        console.error(err.message);
+        res.status(500).json({ error: "Gagal mengambil detail profil" });
+    }
+};
