@@ -5,6 +5,7 @@ require('./config/db'); // Import konfigurasi database
 const app = express();
 const port = 3000;
 
+app.use(cors());
 app.use(express.json());
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
